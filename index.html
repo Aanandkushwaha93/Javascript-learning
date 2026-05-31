@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Js learn</title>
+    <!-- <script>
+        console.log(document.body)
+    </script> -->
+    <style>
+        /* @import url('https://fonts.cdnfonts.com/css/hackers'); */
+
+        body {
+            font-family: 'Hackers', sans-serif;
+        }
+
+        .red {
+            background: red;
+            color: black;
+        }
+
+        .yellow {
+            background: yellow;
+            color: black;
+
+        }
+
+        .bulb {
+            width: 20px;
+            height: 20px;
+            margin-inline: auto;
+            background: gray;
+            border-radius: 50%;
+        }
+
+        .on {
+            background: yellow;
+            box-shadow: 2px;
+            -webkit-box-shadow: -2px 10px 50px 45px #F7FF33;
+            box-shadow: -2px 10px 50px 45px #F7FF33;
+        }
+    </style>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+
+<body style="background:rgb(101, 101, 101);"><!-- this is the end -->
+    <!-- <ul>
+        <li>Home</li>
+        <li>About</li>
+    </ul> -->
+
+    <!-- <form action="">
+       <input type="text" id="name">
+       <input type="text" id="email">
+   </form>  -->
+    <!-- <h2 class="cls">Hello 1</h2>
+    <h2 class="cls" hidden>Hello 2</h2>
+    <h2 class="cls">Hello 3</h2> -->
+    <!-- Auto correction -->
+    <!-- <div class="cls">Hello</h2> -->
+
+    <!-- Access Child Element -->
+    outer last
+    <!-- munna="hello" -->
+    <div id="parent" class="power is ultimate" name="helo">
+        inner first
+        <h3>I am successful </h3>
+        <h3>I am powerful</h3>
+        innner last
+    </div>
+    outer last
+
+
+    <div class="my" id="id1"><span id="spn">SAPN</span></div>
+
+
+    <div class="cls clsLearn " id="cls">
+        HELLOW CLASS LIST
+    </div>
+
+    <button onclick="changeColor()" class="cls btn btn-success">CHANGE COLOR
+        Button
+    </button>
+    <div class="bulb"></div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+    <div id="time"></div>
+    <div id="hack" class="text-center fs-1" style="color: rgb(21, 242, 21);"></div>
+    <div class="container">     
+        <div class="mb-3">
+            <label for="exampleFormControlInput1" class="form-label">Email address</label>
+            <input type="text" class="form-control" id="title" placeholder="Create Todo">
+        </div>
+        <div class="mb-3">
+            <label for="exampleFormControlTextarea1" class="form-label">Example textarea</label>
+            <textarea class="form-control" id="desc" rows="3"></textarea>
+        </div>
+        <button class="btn btn-success" id="submit" onclick="stop()">Submit</button>
+        <button class="btn btn-danger ms-3" id="delete" onclick="playing()">Delete</button>
+        <div class="container text-center">
+            <div class="row">
+                <div class="col" id="todo" ></div>
+
+            </div>
+        </div>
+    </div>
+    
+    <script src="/index.js"></script>
+    <script src="/module2.js"></script>
+    <!-- <div id="cardData"></div> -->
+     
+</body>
+
+</html>
